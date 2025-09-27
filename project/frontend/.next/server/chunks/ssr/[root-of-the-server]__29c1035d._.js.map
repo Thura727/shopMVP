@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 39, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Asus/OneDrive/Desktop/ShopMVP_shop_profile_controller/ShopMVP/frontend/src/components/layout/Footer.js"],"sourcesContent":["   'use client';\r\n\r\n   import Link from 'next/link';\r\n\r\n   const Footer = () => {\r\n       return ( <\r\n           footer className = \"bg-gray-800 text-white py-6\" >\r\n           <\r\n           div className = \"container mx-auto px-4 text-center\" >\r\n           <\r\n           p > & copy; { new Date().getFullYear() }\r\n           ShopMVP.All rights reserved. < /p> <\r\n           /div> <\r\n           /footer>\r\n       );\r\n   };\r\n\r\n   export default Footer;"],"names":[],"mappings":";;;;AAEG;AAFA;;;AAIA,MAAM,SAAS;IACX,qBAAS,8OACL;QAAO,WAAY;;0BACnB,8OACA;gBAAI,WAAY;;kCAChB,8OACA;;4BAAG;4BAAW,IAAI,OAAO,WAAW;4BAAI;;;;;;;oBACN;;;;;;;YAC7B;;;;;;;AAGb;uCAEe","debugId":null}}]
+}
